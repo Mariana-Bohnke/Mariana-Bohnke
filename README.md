@@ -39,6 +39,23 @@ Desenvolvimento de um protótipo de engenharia de veículo aéreo projetado para
 Projeto na área de **exoplanetas** voltado ao ensino de astrofísica na educação básica, explorando uma analogia acústica para representar o método da velocidade radial.
 - **Área:** Astrofísica e Exoplanetologia aplicadas à educação científica.
 - **Ciclo:** desenvolvido de março a agosto de 2026 (concluído).
+- **Repositório oficial:** [Titan-UFRN/velocidade-radial](https://github.com/Titan-UFRN/velocidade-radial)
+
+---
+
+## 📌 Repositório em Destaque
+
+<div align="center">
+
+<a href="https://github.com/Titan-UFRN/velocidade-radial">
+  <img alt="Repositório Titan-UFRN/velocidade-radial" src="https://github-readme-stats.vercel.app/api/pin/?username=Titan-UFRN&repo=velocidade-radial&show_owner=true&bg_color=1E1D2B&title_color=DEC9F0&text_color=E8E4F3&icon_color=F6D1C8&border_color=DEC9F0" />
+</a>
+
+<br/><br/>
+
+[![Acessar Titan-UFRN/velocidade-radial](https://img.shields.io/badge/Titan--UFRN-velocidade--radial-DEC9F0?style=for-the-badge&logo=github&logoColor=3B3355&labelColor=F6D1C8)](https://github.com/Titan-UFRN/velocidade-radial)
+
+</div>
 
 ---
 
